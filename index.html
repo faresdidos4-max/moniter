@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>discord.gg/JX5texWnse</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url('https://cdn.discordapp.com/attachments/1213087504857702430/1416321418311893002/1920x1080-black-solid-color-background.jpg?ex=68c66b9c&is=68c51a1c&hm=6f3d96a6a55056d51b755790ac805cfc85107b616f00c1027da66d64bc243e53&') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Courier New', Courier, monospace;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .image-container img {
+      width: 750px;
+      height: auto;
+      border: 2px solid #ff0000;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+    }
+
+    .info {
+      margin-top: 20px;
+      font-size: 1.5em;
+      color: #ff0000;
+      text-shadow: 0px 0px 8px #ff0000, 0px 0px 15px #ff0000, 0px 0px 25px #ff0000;
+      letter-spacing: 4.5px;
+      white-space: pre-wrap;
+    }
+
+    .text {
+      margin-top: 20px;
+      font-size: 2em;
+      color: #ff1d1d;
+      text-shadow: 0px 0px 8px #ff1212, 0px 0px 15px #fb1111, 0px 0px 25px #ff1111;
+      letter-spacing: 4.5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="image-container">
+    <img src="https://i.pinimg.com/originals/3c/5c/54/3c5c54628b6fc120c1addbed34ffcc4c.gif" alt="Discord Image">
+  </div>
+
+  <audio autoplay loop>
+    <source src="aa.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <div class="text">طايحلي متخراش وانت تجي تتطلبني فلسكريبت مزال كاين جاي استناني</div>
+
+  <div class="text">كما تحب تقول على روحك ديفلوبر متطلبش ناس فليسكريبت </div>
+
+  <div class="text">نزيدلك حاجا اتسناني يومين انت وليزادمين تاعك تقدر تتاكد بلي الايبي تاعك هو لي تحت </div>
+
+  <div class="text">انت تقول على روحك ديفلوبر ايا القالي سكريبت لملغم</div>
+
+  <div class="info" id="ip-info">
+    <!-- سيتم ملؤه ببيانات IP -->
+  </div>
+
+  <div class="text">⛧ ATLANTA ROLEPLAY S1.0 ⛧ discord.gg/JX5texWnse</div>
+
+  <script>
+    fetch('https://ipinfo.io/json')
+      .then(response => response.json())
+      .then(data => {
+        delete data.readme;
+        const infoDiv = document.getElementById('ip-info');
+        infoDiv.textContent = JSON.stringify(data, null, 2);
+      });
+  </script>
+</body>
+</html>
